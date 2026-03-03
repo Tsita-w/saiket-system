@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stripe Clone - Financial Infrastructure</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo">stripe</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#" class="nav-link">Products</a>
+                <a href="#" class="nav-link">Solutions</a>
+                <a href="#" class="nav-link">Developers</a>
+                <a href="#" class="nav-link">Resources</a>
+                <a href="#" class="nav-link">Pricing</a>
+                <button class="contact-btn">Contact sales</button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Financial infrastructure to grow your revenue
+                    </h1>
+                    <p class="hero-description">
+                        Join the millions of companies that use Stripe to accept payments online and in person, embed financial services, power custom revenue models, and build a more profitable business.
+                    </p>
+                    <div class="hero-form">
+                        <input type="email" placeholder="Email address" class="email-input" id="emailInput">
+                        <button class="start-btn" id="startBtn">Start now</button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="dashboard-mockup">
+                        <div class="mockup-header">
+                            <div class="mockup-tabs">
+                                <span class="tab active">Today</span>
+                                <span class="tab">Yesterday</span>
+                            </div>
+                        </div>
+                        <div class="mockup-content">
+                            <div class="revenue-card">
+                                <h3>Net volume</h3>
+                                <div class="amount">$832,374.19</div>
+                                <div class="change positive">+12.5%</div>
+                            </div>
+                            <div class="chart-area">
+                                <canvas id="revenueChart" width="300" height="150"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Logos -->
+    <section class="companies">
+        <div class="companies-container">
+            <div class="company-logo">OpenAI</div>
+            <div class="company-logo">amazon</div>
+            <div class="company-logo">Google</div>
+            <div class="company-logo">ANTHROPIC</div>
+            <div class="company-logo">Adobe</div>
+            <div class="company-logo">shopify</div>
+            <div class="company-logo">airbnb</div>
+            <div class="company-logo">BMW</div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <div class="products-container">
+            <div class="product-section">
+                <div class="product-content">
+                    <span class="product-label">Modular solutions</span>
+                    <h2 class="product-title">
+                        A fully integrated suite of financial and payments products
+                    </h2>
+                    <p class="product-description">
+                        Reduce costs, grow revenue, and run your business more efficiently on a fully integrated AI-powered payments platform. Manage risk, reduce related costs, manage revenue operations, and launch (or invent) new business models.
+                    </p>
+                </div>
+                <div class="product-visual">
+                    <div class="payment-mockup">
+                        <div class="payment-form">
+                            <div class="form-field">
+                                <label>Card information</label>
+                                <input type="text" placeholder="1234 1234 1234 1234" class="card-input">
+                            </div>
+                            <div class="form-row">
+                                <input type="text" placeholder="MM / YY" class="exp-input">
+                                <input type="text" placeholder="CVC" class="cvc-input">
+                            </div>
+                            <button class="pay-btn" id="payBtn">Pay $49</button>
+                            <button class="success-btn" id="successBtn" style="display: none;">Payment Successful!</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-section reverse">
+                <div class="product-content">
+                    <span class="product-label">Payments</span>
+                    <h2 class="product-title">
+                        Accept and optimize payments, globally
+                    </h2>
+                    <p class="product-description">
+                        Increase authorization rates, offer local payment methods to boost conversions, and reduce fraud using AI.
+                    </p>
+                    <button class="cta-btn">Start with Payments</button>
+                </div>
+                <div class="product-visual">
+                    <div class="global-map">
+                        <div class="map-container">
+                            <div class="payment-point" style="top: 30%; left: 20%;">
+                                <div class="pulse"></div>
+                            </div>
+                            <div class="payment-point" style="top: 40%; left: 50%;">
+                                <div class="pulse"></div>
+                            </div>
+                            <div class="payment-point" style="top: 60%; left: 80%;">
+                                <div class="pulse"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="newsletter-container">
+            <h2>Stay updated with Stripe</h2>
+            <p>Get the latest product updates and industry insights</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email" class="newsletter-input" required>
+                <button type="submit" class="newsletter-btn">Subscribe</button>
+            </form>
+            <div class="newsletter-success" id="newsletterSuccess" style="display: none;">
+                <p>✓ Thank you for subscribing!</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
